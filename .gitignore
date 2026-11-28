@@ -1,0 +1,12 @@
+# Video lists may contain URLs that should not be shared. Keep them out of the repository.
+*.tsv
+!examples/*.tsv
+
+# Downloaded videos and logs
+output-videos/
+downloaded.txt
+failed.txt
+*.mp4
+*.mkv
+*.webm
+*.part
